@@ -1,0 +1,8 @@
+import Link from "next/link";
+const items = ["Informações sobre consultas", "Informações sobre especialidades", "Orientação para marcações", "Informações gerais para pacientes"];
+export default function Servicos() {
+ return <><section className="page-hero"><div className="container"><span className="eyebrow light">INFORMAÇÃO AO PACIENTE</span><h1>Serviços e<br/><em>atendimento.</em></h1><p>Consulte a clínica para confirmar disponibilidade, especialidades e procedimentos de marcação.</p></div></section>
+ <section className="section"><div className="container split-content"><div><span className="eyebrow">INFORMAÇÃO IMPORTANTE</span><h2>O que precisa<br/><em>de saber.</em></h2></div><div><p className="lead">Para garantir que a informação apresentada é rigorosa, esta demonstração não atribui à Clínica Girassol especialidades ou serviços que ainda não foram confirmados.</p><p>Entre em contacto diretamente com a clínica para obter informações atualizadas sobre consultas, especialidades, exames, horários e marcações.</p><Link className="button button-primary" href="/contactos">Pedir informações <span>↗</span></Link></div></div>
+ <div className="container service-list">{items.map((item,i)=><div className="service-row" key={item}><span>0{i+1}</span><h3>{item}</h3><span className="service-arrow">↗</span></div>)}</div></section>
+ <section className="contact-strip"><div className="container strip-inner"><div><span className="eyebrow light">CONTACTO DIRECTO</span><h2>Confirme a informação<br/>com a equipa da clínica.</h2></div><a className="button button-light" href="tel:+244226698000">Ligar agora <span>↗</span></a></div></section></>;
+}
